@@ -490,16 +490,20 @@ def dog(c):
     # a small tongue tip, the least convincing alibi in the room
     c.ellipse(478, 500, 13, 10, (226, 124, 130))
     c.ellipse(478, 496, 9, 6, (240, 150, 154), 0.9)
-    # eyes wide open, both pupils pushed to the viewer's right
-    c.ellipse(410, 396, 30, 32, EYE_WHITE)
-    c.ellipse(494, 396, 30, 32, EYE_WHITE)
-    c.ellipse(421, 400, 15, 17, PUPIL)
-    c.ellipse(505, 400, 15, 17, PUPIL)
-    c.ellipse(426, 393, 5, 5, (255, 255, 255), 0.95)
-    c.ellipse(510, 393, 5, 5, (255, 255, 255), 0.95)
+    # eyes: both pupils pressed hard into the far corner of each white, which is what makes the
+    # glance read as a sideways look even at thumbnail size
+    c.ellipse(412, 398, 29, 31, EYE_WHITE)
+    c.ellipse(494, 398, 29, 31, EYE_WHITE)
+    c.ellipse(425, 402, 15, 17, PUPIL)
+    c.ellipse(507, 402, 15, 17, PUPIL)
+    c.ellipse(430, 394, 5, 5, (255, 255, 255), 0.95)
+    c.ellipse(512, 394, 5, 5, (255, 255, 255), 0.95)
     # thin upper lids, not enough to look sleepy
     c.stroke([(382, 376), (410, 368), (438, 376)], 5, GOLD_DARK, 0.9)
     c.stroke([(466, 376), (494, 368), (522, 376)], 5, GOLD_DARK, 0.9)
+    # lower lids turn the stare into a squint, the look of a dog with a plan
+    c.stroke([(386, 416), (412, 423), (438, 416)], 5, GOLD_DARK, 0.85)
+    c.stroke([(468, 416), (494, 423), (520, 416)], 5, GOLD_DARK, 0.85)
     # brows: one level, one raised, the whole alibi
     c.stroke([(382, 350), (436, 344)], 10, GOLD_DARK)
     c.stroke([(470, 330), (522, 344)], 10, GOLD_DARK)
