@@ -9,3 +9,5 @@ A golden retriever sits proudly in front of a sofa cushion that has just burst i
 ## How it runs
 
 Run `python3 main.py`. It draws a 1024 by 1024 PNG at `/output/entry.png`, or at `output/entry.png` when that directory is not available. Everything is rendered with the standard library only, using zlib and struct to write the PNG file, no image libraries.
+
+The scene is built for a small thumbnail: a cool wall behind warm cream fluff, a dark torn opening in the cushion with a pale lining and stitches either side of the rip, and the dog kept large, centred and calm so the joke reads before the detail does.
